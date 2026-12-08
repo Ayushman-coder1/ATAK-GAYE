@@ -1,1 +1,1 @@
-export const BACKEND_URL = "https://atak-gaye-backend.onrender.com";
+export const BACKEND_URL = "https://atak-gaye-backend-u21z.onrender.com/";
